@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+raw_dataset/
+dataset/
+runs/
+yolov8n.pt
+models/*.onnx
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+.DS_Store
