@@ -1,3 +1,4 @@
+# Python
 __pycache__/
 *.pyc
 .venv/
@@ -7,7 +8,19 @@ dataset/
 runs/
 yolov8n.pt
 models/*.onnx
-web/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node and build output
+node_modules/
 web/dist/
+dist/
+build/
 web/*.tsbuildinfo
+
+# OS
 .DS_Store
+Thumbs.db

@@ -2,6 +2,7 @@
   "name": "road-pothole-detection",
   "private": true,
   "version": "1.0.0",
+  "description": "Surveys road damage from a dashboard camera: a YOLOv8 model detects potholes in the browser and logs each one with time, size and GPS position.",
   "type": "module",
   "scripts": {
     "dev": "vite",
