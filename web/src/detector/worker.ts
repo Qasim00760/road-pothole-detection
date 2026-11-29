@@ -4,7 +4,7 @@ import { decode, letterbox, rgbaToChw } from "./geometry";
 
 ort.env.wasm.numThreads = 1;
 
-const MODEL_URL = "/models/pothole-yolov8n.onnx";
+const MODEL_URL = `${import.meta.env.BASE_URL}models/pothole-yolov8n.onnx`;
 let session: ort.InferenceSession | null = null;
 let backend: "webgpu" | "wasm" = "wasm";
 

@@ -59,7 +59,7 @@ export default function App() {
   }, [detect]);
 
   const runSample = useCallback(async (file: string, label: string) => {
-    run(await (await fetch(`/samples/${file}`)).blob(), label);
+    run(await (await fetch(`${import.meta.env.BASE_URL}samples/${file}`)).blob(), label);
   }, [run]);
 
   const onFiles = (files: FileList | null) => {
@@ -87,7 +87,7 @@ export default function App() {
   return (
     <>
       <header className="top">
-        <a className="brand" href="/">
+        <a className="brand" href={import.meta.env.BASE_URL}>
           <span className="brand-mark" aria-hidden="true" />
           <span>Road Pothole Detection</span>
         </a>
@@ -204,7 +204,7 @@ export default function App() {
             {SAMPLES.map((s) => (
               <li key={s.file}>
                 <button className={mode === "photo" && name === s.label ? "is-active" : ""} onClick={() => { setMode("photo"); runSample(s.file, s.label); }} disabled={!ready || busy}>
-                  <img src={`/samples/${s.file}`} alt="" loading="lazy" />
+                  <img src={`${import.meta.env.BASE_URL}samples/${s.file}`} alt="" loading="lazy" />
                   <span>{s.label}</span>
                 </button>
               </li>

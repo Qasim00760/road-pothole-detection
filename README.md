@@ -4,11 +4,11 @@ Surveys road damage from a moving car: a phone on the dashboard streams the road
 
 ## Live Demo
 
-https://mq-road-pothole-detection.netlify.app/
+https://qasim00760.github.io/road-pothole-detection/
 
 ## Tech Stack
 
-TypeScript, React, Vite, Node.js, ONNX Runtime Web (WebGPU and WebAssembly), Vitest, Python, Ultralytics YOLOv8, ONNX, Netlify
+TypeScript, React, Vite, Node.js, ONNX Runtime Web (WebGPU and WebAssembly), Vitest, Python, Ultralytics YOLOv8, ONNX, GitHub Pages, GitHub Actions
 
 ## Getting Started
 
@@ -21,7 +21,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173. The live survey needs camera and location permission, which browsers only give on localhost or HTTPS. `npm test` runs the unit tests and `npm run build` writes the production site to `web/dist`.
+Open http://localhost:5173/road-pothole-detection/. The live survey needs camera and location permission, which browsers only give on localhost or HTTPS. `npm test` runs the unit tests and `npm run build` writes the production site to `web/dist`.
 
 Retrain or export the model (Python 3.10 or newer) after downloading a Pascal VOC pothole dataset into `raw_dataset/`:
 
@@ -51,5 +51,5 @@ web/          React app: detector worker, live camera, size grading, survey log 
 training/     dataset preparation, training, evaluation and export scripts
 models/       trained weights
 docs/         screenshots
-netlify.toml  Netlify build settings
+.github/      workflow that tests, builds and deploys to GitHub Pages on every push
 ```
